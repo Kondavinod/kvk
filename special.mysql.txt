@@ -1,0 +1,23 @@
+show databases;
+use emp_details;
+desc emp;
+select *from emp;
+select * from emp where comm is null;
+select *from emp where MGR  is null;
+select emp_name  from emp where job="SALESMAN" and dept_no=30;
+select *from emp where job="SALESMAN" and dept_no=30 and salary>1500;
+select *from emp where emp_name like"A%" or emp_name like "S%";
+select * from emp where dept_no not in (10,20);
+select * from emp where emp_name  not like '%S';
+select  * from emp where comm IS null AND job='CLERK';
+select  * FROM emp where  mgr IS null AND dept_no IN (10,30);
+select *from emp where job='SALESMAN' and dept_no=30 and salary > 2450;
+select * from emp where job='ANALYST' and dept_no=20 and salary >2500;
+select * from emp where emp_name like 'M%' or emp_name like 'J%';
+select emp_name salary ,salary*12 as annual_salary from emp where dept_no=30;
+select * from emp where emp_name not like '%ES' and  emp_name not like  '%R';
+select *from emp where job='SALESMAN' and emp_name like '%E_' and salary between 1000 and 9999;
+select * from emp where hire_date> '1981-01-01';
+select * from emp where job not in ('SALESMAN' ,'CLERK') and dept_no in (10,20) and salary between 1000 and 3000;
+select *from emp where hire_date >'1981-02-28';
+
